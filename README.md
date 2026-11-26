@@ -24,3 +24,5 @@ Repositorio de estudio, desarrollo de contratos inteligentes y ejercicios práct
 - **Lenguaje:** Solidity (`^0.8.24`)
 - **Librerías:** OpenZeppelin Contracts
 - **Entornos:** Remix IDE / Foundry
+- ## 🧪 Proyectos con Foundry
+- **[Foundry Calculadora (Unit & Fuzzing Testing)](https://github.com/juliofuriano/foundry-calculadora)**
